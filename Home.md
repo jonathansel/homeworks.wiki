@@ -1,7 +1,7 @@
 ```
 Author: jonathansel
 Branch: homework_2
-Commit: 9b61c8303e956bf181c55b7f75a7d082b6442f27
+Commit: 6fad555e867283ea2f0a9741de0442ba85575da3
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -29,12 +29,11 @@ echo You spring fearless clever | ./fortune_teller
 
 +++ Expected output
 
-@@ -4,6 +4,6 @@
+@@ -4,5 +4,6 @@
 
  (pick from 'spring', 'summer', 'autumn', 'winter')
  Please enter an adjective:
  Please enter another adjective:
--Size of adj vector: 2
 +
  Here is your description:
  You, the clever STL guru that eats UB for breakfast
@@ -49,7 +48,6 @@ Please enter the time of year when you were born:
 (pick from 'spring', 'summer', 'autumn', 'winter')
 Please enter an adjective:
 Please enter another adjective:
-Size of adj vector: 2
 Here is your description:
 You, the clever STL guru that eats UB for breakfast
 
