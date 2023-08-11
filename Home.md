@@ -1,7 +1,7 @@
 ```
 Author: jonathansel
 Branch: homework_2
-Commit: 6fad555e867283ea2f0a9741de0442ba85575da3
+Commit: 1a1953de3b4a9233a09853b47719c6fd0ba49e4f
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
