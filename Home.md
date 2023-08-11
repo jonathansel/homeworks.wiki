@@ -1,7 +1,7 @@
 ```
 Author: jonathansel
 Branch: homework_2
-Commit: 4bf7263fc289f1fcab34c5e365501e3e991af2f1
+Commit: d64e16a7985f0eb1368d68f104cf5523567d4d03
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -10,54 +10,6 @@ Commit: 4bf7263fc289f1fcab34c5e365501e3e991af2f1
 |  | Copy of the example (fill me) | Ls output test | ✅ |
 | Homework 2 | Fortune teller | Build binary | ✅ |
 |  |  | Fortune telling checks out for you in spring | ✅ |
-|  |  | Fortune telling checks out for me in autumn | ❌ |
-
-# Encountered errors
-
-<details><summary><b>Homework 2 | Fortune teller | Fortune telling checks out for me in autumn</b></summary>
-
-
-**`Status code`** 13
-
-**`Input`**
-```
-echo I autumn fearless clever | ./fortune_teller
-```
-
-**`Output mismatch`**
-```diff
---- Actual output
-
-+++ Expected output
-
-@@ -6,4 +6,4 @@
-
- Please enter another adjective:
- 
- Here is your description:
--I, the clever winter that finds errors quicker than the compiler
-+I, the clever coding beast that finds errors quicker than the compiler
-
-```
-
-**`stdout`**
-```
-Welcome to the fortune teller program!
-Please enter your name:
-Please enter the time of year when you were born:
-(pick from 'spring', 'summer', 'autumn', 'winter')
-Please enter an adjective:
-Please enter another adjective:
-
-Here is your description:
-I, the clever winter that finds errors quicker than the compiler
-
-```
-
-
---------
-
-</details>
-
+|  |  | Fortune telling checks out for me in autumn | ✅ |
 --------
 With ❤️ from Homework Bot 🤖
