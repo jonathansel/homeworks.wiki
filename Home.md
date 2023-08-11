@@ -1,7 +1,7 @@
 ```
 Author: jonathansel
 Branch: homework_2
-Commit: cbff3a6e9343d7a67cdf1891e96bcf5387382330
+Commit: 16af7cae054ef917a5c045a2a61faaeb8242d894
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -29,18 +29,20 @@ echo You spring fearless clever | ./fortune_teller
 
 +++ Expected output
 
-@@ -1,4 +1,9 @@
+@@ -1,8 +1,9 @@
 
  Welcome to the fortune teller program!
--Please enter your name: Please enter the time of year when you were born:
+-Please enter your name: 
 +Please enter your name:
-+Please enter the time of year when you were born:
+ Please enter the time of year when you were born:
  (pick from 'spring', 'summer', 'autumn', 'winter')
--Please enter an adjective: Please enter another adjective: You, the fearless STL guru that eats UB for breakfast
+-Please enter an adjective: 
+-Please enter another adjective: 
 +Please enter an adjective:
 +Please enter another adjective:
 +
-+Here is your description:
+ Here is your description:
+-You, the fearless STL guru that eats UB for breakfast
 +You, the clever STL guru that eats UB for breakfast
 
 ```
@@ -48,9 +50,13 @@ echo You spring fearless clever | ./fortune_teller
 **`stdout`**
 ```
 Welcome to the fortune teller program!
-Please enter your name: Please enter the time of year when you were born:
+Please enter your name: 
+Please enter the time of year when you were born:
 (pick from 'spring', 'summer', 'autumn', 'winter')
-Please enter an adjective: Please enter another adjective: You, the fearless STL guru that eats UB for breakfast
+Please enter an adjective: 
+Please enter another adjective: 
+Here is your description:
+You, the fearless STL guru that eats UB for breakfast
 
 ```
 
