@@ -1,7 +1,7 @@
 ```
 Author: jonathansel
 Branch: homework_3
-Commit: 026a584c8ea020b498ecc0211648df30dd06f3dd
+Commit: b002fc45656654a567c8fc621508811bb7742799
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -12,18 +12,19 @@ Commit: 026a584c8ea020b498ecc0211648df30dd06f3dd
 |  |  | Fortune telling checks out for you in spring | ✅ |
 |  |  | Fortune telling checks out for me in autumn | ✅ |
 | Homework 3 | Guessing game | Build binary | ✅ |
-|  |  | Guess 1 out of 1 numbers | ❌ |
+|  |  | Guess 1 out of 1 numbers | ✅ |
+|  |  | Guess after some searching | ❌ |
 
 # Encountered errors
 
-<details><summary><b>Homework 3 | Guessing game | Guess 1 out of 1 numbers</b></summary>
+<details><summary><b>Homework 3 | Guessing game | Guess after some searching</b></summary>
 
 
 **`Status code`** 13
 
 **`Input`**
 ```
-echo 1 1 1 | ./guessing_game
+echo 1 1 0 2 1 | ./guessing_game
 ```
 
 **`Output mismatch`**
@@ -32,17 +33,14 @@ echo 1 1 1 | ./guessing_game
 
 +++ Expected output
 
-@@ -1,6 +1,6 @@
+@@ -4,5 +4,5 @@
 
- Welcome to the GUESSING GAME!
- I will generate a number and you will guess it!
--Please provide the smallest number: 
--Please provide the largest number: 
-+Please provide the smallest number:
-+Please provide the largest number:
+ Please provide the largest number:
  I've generated a number. Try to guess it!
--Please provide the next guess: You've done it! You guessed the number 1 in 1 guesses
-+Please provide the next guess: You've done it! You guessed the number 1 in 1 guesses!
+ Please provide the next guess: Your number is too small. Try again!
+-Please provide the next guess: Your number is too big. Try again!!
++Please provide the next guess: Your number is too big. Try again!
+ Please provide the next guess: You've done it! You guessed the number 1 in 3 guesses!
 
 ```
 
@@ -50,10 +48,12 @@ echo 1 1 1 | ./guessing_game
 ```
 Welcome to the GUESSING GAME!
 I will generate a number and you will guess it!
-Please provide the smallest number: 
-Please provide the largest number: 
+Please provide the smallest number:
+Please provide the largest number:
 I've generated a number. Try to guess it!
-Please provide the next guess: You've done it! You guessed the number 1 in 1 guesses
+Please provide the next guess: Your number is too small. Try again!
+Please provide the next guess: Your number is too big. Try again!!
+Please provide the next guess: You've done it! You guessed the number 1 in 3 guesses!
 
 ```
 
